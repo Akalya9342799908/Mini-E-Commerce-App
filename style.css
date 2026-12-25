@@ -1,0 +1,69 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Baloo 2", system-ui, sans-serif;
+  font-weight: 500;
+  background: #ffb000;
+  color: #2b0a1e;
+  padding: 1.5rem;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  max-width: 60rem;
+  margin: 0 auto 2rem;
+}
+h1 { font-size: clamp(2.5rem, 10vw, 5rem); line-height: 1; font-weight: 800; }
+
+button {
+  font: inherit;
+  font-weight: 800;
+  padding: 0.5rem 1.2rem;
+  background: #c4005a;
+  color: #ffffff;
+  border: 3px solid #2b0a1e;
+  border-radius: 8px;
+  box-shadow: 4px 4px 0 #2b0a1e;
+  cursor: pointer;
+}
+button:active { transform: translate(4px, 4px); box-shadow: none; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+#products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  gap: 1.5rem;
+  max-width: 60rem;
+  margin: 0 auto;
+}
+.product {
+  background: #fff6e0;
+  border: 3px solid #2b0a1e;
+  box-shadow: 8px 8px 0 #2b0a1e;
+  padding: 1.25rem;
+  text-align: center;
+}
+.emoji { font-size: 4rem; }
+.product p { margin-bottom: 0.75rem; }
+
+dialog {
+  margin: auto;
+  width: min(92vw, 28rem);
+  padding: 1.5rem;
+  background: #fff6e0;
+  color: #2b0a1e;
+  border: 4px solid #2b0a1e;
+}
+dialog::backdrop { background: #2b0a1ecc; }
+
+ul { list-style: none; margin: 1rem 0; }
+li { display: flex; align-items: center; gap: 0.6rem; padding: 0.5rem 0; border-bottom: 2px dashed #2b0a1e; }
+li span:first-child { flex: 1; }
+li button { padding: 0 0.6rem; box-shadow: none; }
+.total { font-size: 1.5rem; font-weight: 800; margin-bottom: 1rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 1rem; }
+#note { margin-top: 1rem; }

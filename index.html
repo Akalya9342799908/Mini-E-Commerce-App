@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mithai Box | Sweet Shop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mithai Box</h1>
+    <button id="open-cart" type="button">Cart: <span id="count">0</span></button>
+  </header>
+
+  <main id="products"></main>
+
+  <dialog id="cart">
+    <h2>Checkout preview</h2>
+    <ul id="items"></ul>
+    <p class="total">Total: <span id="total">₹0</span></p>
+    <div class="actions">
+      <button id="close" type="button">Keep shopping</button>
+      <button id="order" type="button">Place demo order</button>
+    </div>
+    <p id="note" role="status"></p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
